@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>SkillTrace report</title><style>
+:root{color-scheme:light dark;--bg:#f7f7ef;--panel:#fffef8;--ink:#16342a;--muted:#4d6258;--line:#d8e2d8;--bar:#24664e}
+@media(prefers-color-scheme:dark){:root{--bg:#14201b;--panel:#1c2d25;--ink:#e4f1e7;--muted:#a9c5b3;--line:#456256;--bar:#7cc5a1}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{margin:auto;max-width:1150px;padding:36px 20px 60px}h1{font-size:2rem;margin:0 0 8px}h2{font-size:1.2rem;margin:0 0 12px}
+small,p{color:var(--muted)}section{padding:18px;margin:16px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:18px 0}
+.cards div{padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.cards strong{display:block;font-size:1.4rem}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td code,pre{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer}.track{position:relative;height:1.2rem;min-width:110px;background:var(--bg)}
+.bar{display:block;position:absolute;top:4px;height:10px;background:var(--bar);border-radius:4px}.badge{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+</style></head><body><main>
+<header><small>SkillTrace · Local execution report</small><h1>fixture-workflow</h1><p>Run <code>d65d2e5f011b4764817d314eaeb8ae1a</code></p><p>Fixture-based demonstration. The local tasks ran with synthetic inputs.</p></header>
+<div class="cards"><div><small>Status</small><strong>ok</strong></div><div><small>Duration</small><strong>31.000 ms</strong></div><div><small>Spans</small><strong>4</strong></div><div><small>Events</small><strong>19</strong></div><div><small>Tools</small><strong>1</strong></div></div>
+<section><h2>Span timeline</h2><div class="scroll"><table><thead><tr><th>Span</th><th>Status</th><th>Start offset</th><th>Duration</th><th>Timeline</th></tr></thead><tbody><tr><th scope="row" style="padding-left:8px">example-workflow<br><small>06bd923e43974b2d · parent run</small></th><td>ok</td><td>0.000 ms</td><td>31.000 ms</td><td><div class="track" aria-label="From 0.000 ms to 31.000 ms"><span class="bar" style="left:0.0000%;width:100.0000%"></span></div></td></tr><tr><th scope="row" style="padding-left:20px">check-records<br><small>735189514a6d42f9 · parent 06bd923e43974b2d</small></th><td>ok</td><td>16.000 ms</td><td>15.000 ms</td><td><div class="track" aria-label="From 16.000 ms to 31.000 ms"><span class="bar" style="left:51.6129%;width:48.3871%"></span></div></td></tr><tr><th scope="row" style="padding-left:20px">prepare-context<br><small>48889b7bb0b944c4 · parent 06bd923e43974b2d</small></th><td>ok</td><td>16.000 ms</td><td>15.000 ms</td><td><div class="track" aria-label="From 16.000 ms to 31.000 ms"><span class="bar" style="left:51.6129%;width:48.3871%"></span></div></td></tr><tr><th scope="row" style="padding-left:20px">format-result<br><small>5d30bf21f7e343c5 · parent 06bd923e43974b2d</small></th><td>ok</td><td>31.000 ms</td><td>0.000 ms</td><td><div class="track" aria-label="From 31.000 ms to 31.000 ms"><span class="bar" style="left:100.0000%;width:0.0000%"></span></div></td></tr></tbody></table></div></section>
+<section><h2>Resource accounting</h2><p>Null values indicate unavailable measurements. Coverage counts reported operations.</p><pre>{
+  &quot;input_tokens&quot;: null,
+  &quot;output_tokens&quot;: null,
+  &quot;cached_tokens&quot;: null,
+  &quot;cost&quot;: null,
+  &quot;operations&quot;: 1,
+  &quot;coverage&quot;: {
+    &quot;input_tokens&quot;: 0,
+    &quot;output_tokens&quot;: 0,
+    &quot;cached_tokens&quot;: 0,
+    &quot;cost&quot;: 0
+  },
+  &quot;by_source&quot;: {
+    &quot;unavailable&quot;: {}
+  },
+  &quot;conflicting_operations&quot;: 0,
+  &quot;rejected_usage_events&quot;: 0
+}</pre></section>
+<section><h2>Trace integrity</h2><p>No integrity issues detected.</p></section>
+<section><h2>Skills and workflow</h2><div class="scroll"><table><thead><tr><th>Type</th><th>Origin</th><th>UTC timestamp</th><th>Span</th><th>Evidence</th></tr></thead><tbody><tr><td>workflow.started</td><td>observed</td><td>2026-12-29T16:57:50.301587Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;workflow_id&quot;: &quot;example-workflow&quot;
+}</pre></details></td></tr><tr><td>skill.selected</td><td>observed</td><td>2026-12-29T16:57:50.303098Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;skill&quot;: &quot;check-records&quot;
+}</pre></details></td></tr><tr><td>skill.loaded</td><td>observed</td><td>2026-12-29T16:57:50.303098Z</td><td>735189514a6d42f9</td><td><details><summary>Attributes</summary><pre>{
+  &quot;skill&quot;: &quot;check-records&quot;
+}</pre></details></td></tr><tr><td>context.prepared</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>48889b7bb0b944c4</td><td><details><summary>Attributes</summary><pre>{
+  &quot;record_count&quot;: 2
+}</pre></details></td></tr><tr><td>workflow.finished</td><td>observed</td><td>2026-12-29T16:57:50.321251Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;workflow_id&quot;: &quot;example-workflow&quot;,
+  &quot;status&quot;: &quot;ok&quot;
+}</pre></details></td></tr></tbody></table></div></section><section><h2>Models and tools</h2><div class="scroll"><table><thead><tr><th>Type</th><th>Origin</th><th>UTC timestamp</th><th>Span</th><th>Evidence</th></tr></thead><tbody><tr><td>tool.called</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>5d30bf21f7e343c5</td><td><details><summary>Attributes</summary><pre>{
+  &quot;tool&quot;: &quot;json.dumps&quot;
+}</pre></details></td></tr></tbody></table></div></section><section><h2>Contracts and approvals</h2><div class="scroll"><table><thead><tr><th>Type</th><th>Origin</th><th>UTC timestamp</th><th>Span</th><th>Evidence</th></tr></thead><tbody><tr><td>contract.checked</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>735189514a6d42f9</td><td><details><summary>Attributes</summary><pre>{
+  &quot;status&quot;: &quot;passed&quot;,
+  &quot;valid&quot;: true
+}</pre></details></td></tr></tbody></table></div></section><section><h2>Errors and recovery</h2><p>No matching events were recorded.</p></section><section><h2>Artifacts and evaluations</h2><div class="scroll"><table><thead><tr><th>Type</th><th>Origin</th><th>UTC timestamp</th><th>Span</th><th>Evidence</th></tr></thead><tbody><tr><td>artifact.created</td><td>observed</td><td>2026-12-29T16:57:50.321251Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;reference&quot;: &quot;d65d2e5f011b4764817d314eaeb8ae1a-record-summary.json&quot;,
+  &quot;bytes&quot;: 14
+}</pre></details></td></tr></tbody></table></div></section>
+<section><details><summary>Complete event log</summary><div class="scroll"><table><thead><tr><th>Type</th><th>Origin</th><th>UTC timestamp</th><th>Span</th><th>Evidence</th></tr></thead><tbody><tr><td>run.started</td><td>observed</td><td>2026-12-29T16:57:50.299857Z</td><td>run</td><td><details><summary>Attributes</summary><pre>{
+  &quot;fixture&quot;: true,
+  &quot;name&quot;: &quot;fixture-workflow&quot;
+}</pre></details></td></tr><tr><td>span.started</td><td>observed</td><td>2026-12-29T16:57:50.301587Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;name&quot;: &quot;example-workflow&quot;,
+  &quot;kind&quot;: &quot;workflow&quot;
+}</pre></details></td></tr><tr><td>workflow.started</td><td>observed</td><td>2026-12-29T16:57:50.301587Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;workflow_id&quot;: &quot;example-workflow&quot;
+}</pre></details></td></tr><tr><td>skill.selected</td><td>observed</td><td>2026-12-29T16:57:50.303098Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;skill&quot;: &quot;check-records&quot;
+}</pre></details></td></tr><tr><td>span.started</td><td>observed</td><td>2026-12-29T16:57:50.303098Z</td><td>735189514a6d42f9</td><td><details><summary>Attributes</summary><pre>{
+  &quot;name&quot;: &quot;check-records&quot;,
+  &quot;kind&quot;: &quot;skill&quot;
+}</pre></details></td></tr><tr><td>skill.loaded</td><td>observed</td><td>2026-12-29T16:57:50.303098Z</td><td>735189514a6d42f9</td><td><details><summary>Attributes</summary><pre>{
+  &quot;skill&quot;: &quot;check-records&quot;
+}</pre></details></td></tr><tr><td>span.started</td><td>observed</td><td>2026-12-29T16:57:50.303098Z</td><td>48889b7bb0b944c4</td><td><details><summary>Attributes</summary><pre>{
+  &quot;name&quot;: &quot;prepare-context&quot;,
+  &quot;kind&quot;: &quot;context&quot;
+}</pre></details></td></tr><tr><td>context.prepared</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>48889b7bb0b944c4</td><td><details><summary>Attributes</summary><pre>{
+  &quot;record_count&quot;: 2
+}</pre></details></td></tr><tr><td>resource.measured</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>48889b7bb0b944c4</td><td><details><summary>Attributes</summary><pre>{
+  &quot;input_tokens&quot;: null,
+  &quot;cost&quot;: null,
+  &quot;usage_id&quot;: &quot;demo-model&quot;,
+  &quot;source&quot;: &quot;unavailable&quot;
+}</pre></details></td></tr><tr><td>span.finished</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>48889b7bb0b944c4</td><td><details><summary>Attributes</summary><pre>{
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;duration_ns&quot;: 15000000
+}</pre></details></td></tr><tr><td>contract.checked</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>735189514a6d42f9</td><td><details><summary>Attributes</summary><pre>{
+  &quot;status&quot;: &quot;passed&quot;,
+  &quot;valid&quot;: true
+}</pre></details></td></tr><tr><td>span.finished</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>735189514a6d42f9</td><td><details><summary>Attributes</summary><pre>{
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;duration_ns&quot;: 15000000
+}</pre></details></td></tr><tr><td>span.started</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>5d30bf21f7e343c5</td><td><details><summary>Attributes</summary><pre>{
+  &quot;name&quot;: &quot;format-result&quot;,
+  &quot;kind&quot;: &quot;tool&quot;
+}</pre></details></td></tr><tr><td>tool.called</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>5d30bf21f7e343c5</td><td><details><summary>Attributes</summary><pre>{
+  &quot;tool&quot;: &quot;json.dumps&quot;
+}</pre></details></td></tr><tr><td>span.finished</td><td>observed</td><td>2026-12-29T16:57:50.319252Z</td><td>5d30bf21f7e343c5</td><td><details><summary>Attributes</summary><pre>{
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;duration_ns&quot;: 0
+}</pre></details></td></tr><tr><td>artifact.created</td><td>observed</td><td>2026-12-29T16:57:50.321251Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;reference&quot;: &quot;d65d2e5f011b4764817d314eaeb8ae1a-record-summary.json&quot;,
+  &quot;bytes&quot;: 14
+}</pre></details></td></tr><tr><td>workflow.finished</td><td>observed</td><td>2026-12-29T16:57:50.321251Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;workflow_id&quot;: &quot;example-workflow&quot;,
+  &quot;status&quot;: &quot;ok&quot;
+}</pre></details></td></tr><tr><td>span.finished</td><td>observed</td><td>2026-12-29T16:57:50.321251Z</td><td>06bd923e43974b2d</td><td><details><summary>Attributes</summary><pre>{
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;duration_ns&quot;: 31000000
+}</pre></details></td></tr><tr><td>run.finished</td><td>observed</td><td>2026-12-29T16:57:50.322251Z</td><td>run</td><td><details><summary>Attributes</summary><pre>{
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;duration_ns&quot;: 31000000
+}</pre></details></td></tr></tbody></table></div></details></section>
+</main></body></html>
